@@ -1,0 +1,14 @@
+//How to reverse a string
+#include <stdio.h>
+
+int main()
+{
+    int i;
+    char str[4]="code";
+    
+    for(i=3; i>=0; i--){
+        printf("%s",str[i]);
+    }
+
+    return 0;
+}
